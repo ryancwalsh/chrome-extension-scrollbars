@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Scrollbars (Walsh)",
+  "version": "1.0",
+  "description": "Overrides scrollbars to have higher contrast.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*", "file://*/*"],
+      "css": ["scrollbars.css"]
+    }
+  ]
+}
